@@ -2,7 +2,7 @@ import { Body, Controller, Delete, Get, HttpCode, HttpStatus, Param, ParseIntPip
 import { JogoService } from "../services/jogo.service";
 import { Jogo } from "../entities/jogo.entity";
 
-@Controller("/produtos")
+@Controller("/jogos")
 export class JogoController{
 
     constructor(private readonly jogoService: JogoService) {}
@@ -21,7 +21,7 @@ export class JogoController{
 
     @Get('/nome/:nome')
     @HttpCode(HttpStatus.OK) // HTTP Status 200
-    findByTitulo(@Param('nome') nome: string): Promise<Jogo[]>{
+    findByTipo(@Param('nome') nome: string): Promise<Jogo[]>{
         return this.jogoService.findByNome(nome);
     }
 

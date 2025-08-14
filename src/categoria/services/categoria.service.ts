@@ -59,7 +59,7 @@ export class CategoriaService{
         let buscaCategoria: Categoria = await this.findById(id);
         
         if (!buscaCategoria)
-            throw new HttpException('Categoria não foi encontrado!', HttpStatus.NOT_FOUND)
+            throw new HttpException('Categoria não foi encontrada!', HttpStatus.NOT_FOUND)
 
         return await this.categoriaRepository.delete(id);
         

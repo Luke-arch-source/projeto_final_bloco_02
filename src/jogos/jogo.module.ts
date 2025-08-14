@@ -13,4 +13,4 @@ import { JogoController } from "./controllers/jogo.controller";
     exports: [TypeOrmModule]
 })
 
-export class ProdutoModule { }
+export class JogoModule { }
